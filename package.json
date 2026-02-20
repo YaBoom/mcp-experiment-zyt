@@ -1,0 +1,26 @@
+{
+  "name": "mcp-experiment-zyt",
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) 实验项目 - 仅供学习测试",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "server": "node src/server.js",
+    "client": "node src/client.js",
+    "test": "node test/test-connection.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "experiment"
+  ],
+  "author": "YaBoom",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "canvas": "^3.2.1",
+    "node-fetch": "^3.3.2",
+    "zod": "^4.3.6"
+  }
+}
